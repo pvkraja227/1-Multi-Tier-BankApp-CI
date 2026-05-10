@@ -3,9 +3,9 @@ GitOps Masterclass | DevOps CICD Project
 
 all 3 repos go hand in hand: infra AWS EKS / app src (CI) / yaml manifest (CD)
 
-ArgoCD-EKS-Terraform-BankAPP
-Multi-Tier-BankApp-CI 
-Multi-Tier-BankApp-CD
+3-ArgoCD-EKS-Terraform-BankAPP
+1-Multi-Tier-BankApp-CI 
+2-Multi-Tier-BankApp-CD
 
 Gitops is a process to automate infra and application deployment, using git as a single source of truth.
 
